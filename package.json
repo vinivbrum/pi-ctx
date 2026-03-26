@@ -1,0 +1,17 @@
+{
+  "name": "pi-ctx",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lean-ctx inspired context tools for Pi",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-agent-core": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  },
+  "dependencies": {}
+}
